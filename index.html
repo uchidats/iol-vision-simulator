@@ -4,27 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>眼内レンズ 網膜像シミュレーター（研究版・方式 B・開発中）</title>
+<title>眼内レンズ 網膜像シミュレーター（研究版・方式 B）</title>
 <meta name="robots" content="noindex, nofollow, noimageindex">
-  <script type="module" crossorigin src="./assets/index-B5kxexz_.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/historyManual-BR3EAvhZ.js">
-  <link rel="stylesheet" crossorigin href="./assets/historyManual-Dmx8AFD4.css">
+  <script type="module" crossorigin src="./assets/index-CYsrljKl.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/historyManual-CAbbAPP3.js">
+  <link rel="stylesheet" crossorigin href="./assets/historyManual-CLBba49k.css">
   <link rel="stylesheet" crossorigin href="./assets/index-u85pzcVN.css">
 </head>
-<body data-calc="B">
+<body data-calc="B" data-ui-level="basic">
 <header class="appbar">
-  <h1>眼内レンズ 網膜像シミュレーター</h1>
+  <div class="brand-group">
+    <h1>眼内レンズ 網膜像シミュレーター</h1>
+    <span class="chip research" id="researchBadge">研究版</span>
+  </div>
   <nav class="calc-modes" id="calcModes" aria-label="計算方式">
-    <a href="./mode-a.html" data-calc="A">方式 A<small>屈折値を指定</small></a>
-    <a href="./index.html" data-calc="B" aria-current="page">方式 B<small>眼と IOL の形を指定</small></a>
+    <a href="./mode-a.html" data-calc="A">方式 A<small>屈折値</small></a>
+    <a href="./index.html" data-calc="B" aria-current="page">方式 B<small>眼・IOL形状</small></a>
   </nav>
   <nav class="modes" id="modes" aria-label="表示モード" hidden></nav>
-  <span class="chip research" id="researchBadge">研究版</span>
-  <span class="chip" id="modelChip">仮想 IOL・合成模型眼</span>
-  <button class="manual-btn" type="button" id="manualBtn">使い方</button>
-  <button class="info-btn" type="button" id="aboutBtn" aria-label="このシミュレーションについて">i</button>
+  <div class="header-spacer"></div>
+  <div class="header-right" id="headerRight">
+    <div class="seg-inline" id="headerCalcMethod" role="group" aria-label="波長計算方式">
+      <button type="button" data-method="monochromatic" aria-pressed="true">単色</button>
+      <button type="button" data-method="polychromatic" aria-pressed="false">カラー</button>
+    </div>
+    <button class="info-btn" type="button" id="colourInfoTop" aria-label="単色と多波長カラーの計算の説明">i</button>
+    <button class="manual-btn" type="button" id="manualBtn">使い方</button>
+    <button class="info-btn" type="button" id="aboutBtn" aria-label="このシミュレーションについて">i</button>
+  </div>
 </header>
-<p class="basic-note" id="basicNote"><strong>研究用・未検証の仮説モデルです。診療・製品選定には使えません。実在患者の情報を入力しないでください。</strong> <a target="_blank" rel="noopener noreferrer" href="./sources.html">出典と利用条件</a>　光学的に計算した網膜像のシミュレーションです。実際の見え方や視力の予測ではありません。仮想の IOL と合成の模型眼による計算で、実在の製品・患者の値ではありません。</p>
+<div class="notice-strip" role="note">
+  <p class="basic-note" id="basicNote"><strong>研究用・未検証の仮説モデルです。診療・製品選定には使えません。実在患者の情報を入力しないでください。</strong> <a target="_blank" rel="noopener noreferrer" href="./sources.html">出典と利用条件</a>　光学的に計算した網膜像のシミュレーションです。実際の見え方や視力の予測ではありません。仮想の IOL と合成の模型眼による計算で、実在の製品・患者の値ではありません。</p>
+  <span class="summary-tag" id="quickSummaryTag"></span>
+</div>
 <main class="wrap" id="app"><p class="boot" id="boot">読み込み中…</p></main>
 <noscript>このページは JavaScript が必要です。</noscript>
 </body>
